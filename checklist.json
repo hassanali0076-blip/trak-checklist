@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "TRAK — master checklist",
-  "updatedAt": "2026-09-13T01:38:48Z",
+  "updatedAt": "2026-09-17T04:01:17Z",
   "reviewedThrough": "2026-09-13",
   "release": {
     "native": "iOS Build 488 is Apple VALID and available in the internal Trak beta group. It contains the reviewed Search and designer-icon release, the multi-select To list correction and a picker showing 62 distinct artworks instead of duplicate aliases. Matching signed Android Build 488 is prepared for the established manual upload route but has not been distributed. Physical acceptance remains pending.",
@@ -16,6 +16,10 @@
     "On 13 September, Aadam closed the current Needs checking queue for now. A recurrence is tracked as a new ticket rather than reopening an older sign-off."
   ],
   "changes": [
+    {
+      "date": "2026-09-17",
+      "text": "Added the planned Flutter barcode nutrition check. It is one additive screen for questionable or conflicting barcode data; trusted scans and every existing scanner, Product Not Found, Food Editor and label-scanning screen remain unchanged. This is a design record only, not an app implementation or release."
+    },
     {
       "date": "2026-09-13",
       "text": "Closed all 67 Needs checking items for now at Aadam’s direction. Their existing evidence remains historical rather than being relabeled as new phone acceptance; any returning symptom gets a fresh ticket with current build and device evidence."
@@ -1270,6 +1274,15 @@
       "summary": "The local-admission correction is retained in the later release lines. The previous delayed Undo report remains a required reconnect phone check rather than an assumed pass. Closed for now by Aadam on 13 September 2026; this is an administrative close, not new phone acceptance.",
       "nextStep": "Closed for now. If the symptom returns, create a new ticket with the affected build, device and reproduction details rather than reopening this historical item.",
       "updated": "2026-09-13"
+    },
+    {
+      "id": "barcode-nutrition-conflict-check",
+      "title": "Check questionable barcode nutrition before logging",
+      "area": "Search & catalogue",
+      "status": "planned",
+      "summary": "The approved Flutter design adds one check screen only when nutrition linked to a barcode may not match the product label. Existing scanner, Product Not Found, Food Editor, label scanner and shared styling remain unchanged. Normal trusted scans still go directly to Food Editor. This is a prototype and checklist record only; nothing is implemented or released.",
+      "nextStep": "Implement it as an additive Flutter route. Scan the label must reuse the existing label-scanning flow; The label matches must continue with the existing barcode result. Before release, verify trusted, conflicting and not-found barcode paths on iOS and Android and confirm that all existing screens remain visually and behaviourally unchanged.",
+      "updated": "2026-09-17"
     },
     {
       "id": "native-ftux-feature-tutorial-modals",

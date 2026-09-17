@@ -1,6 +1,6 @@
 # TRAK — master checklist
 
-Updated: 2026-09-13T01:38:48Z · Reviewed through 2026-09-13
+Updated: 2026-09-17T04:01:17Z · Reviewed through 2026-09-13
 
 - native: iOS Build 488 is Apple VALID and available in the internal Trak beta group. It contains the reviewed Search and designer-icon release, the multi-select To list correction and a picker showing 62 distinct artworks instead of duplicate aliases. Matching signed Android Build 488 is prepared for the established manual upload route but has not been distributed. Physical acceptance remains pending.
 - backend: Backend 2726 is verified live with the additive remote icon-assignment system. Production icon mappings remain disabled and empty; the reviewed staging manifest has not been published to production. Catalogue corrections remain live, but safe propagation of later display-name edits into older linked snapshots is still unresolved.
@@ -136,6 +136,14 @@ Next: After Build 488 phone acceptance, compare the frozen staging manifest with
 
 
 ## Planned
+
+### Check questionable barcode nutrition before logging
+
+ID: barcode-nutrition-conflict-check · Search & catalogue · Reviewed 2026-09-17
+
+The approved Flutter design adds one check screen only when nutrition linked to a barcode may not match the product label. Existing scanner, Product Not Found, Food Editor, label scanner and shared styling remain unchanged. Normal trusted scans still go directly to Food Editor. This is a prototype and checklist record only; nothing is implemented or released.
+
+Next: Implement it as an additive Flutter route. Scan the label must reuse the existing label-scanning flow; The label matches must continue with the existing barcode result. Before release, verify trusted, conflicting and not-found barcode paths on iOS and Android and confirm that all existing screens remain visually and behaviourally unchanged.
 
 ### Add first-use guides for key app features
 
